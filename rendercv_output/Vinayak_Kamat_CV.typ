@@ -6,7 +6,7 @@
   name: "Vinayak Kamat",
   title: "Vinayak Kamat - CV",
   footer: context { [#emph[Vinayak Kamat -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Oct 2026] ],
+  top-note: [ #emph[Last updated in Nov 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,15 +80,15 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 10,
-    day: 18,
+    month: 11,
+    day: 19,
   ),
 )
 
 
 = Vinayak Kamat
 
-  #headline([Junior AI\/ML Engineer])
+  #headline([AI Engineer | Python Backend | Generative AI & LLM Systems])
 
 #connections(
   [#connection-with-icon("location-dot")[Mumbai, India]],
@@ -101,21 +101,25 @@
 
 == Summary
 
-Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. Experience with end-to-end RAG pipelines, PyTorch-to-ONNX inference optimization, and ML services on AWS (Lambda, ECR, DynamoDB). Built on-device AI with llama.cpp and a real-time hallucination detection gateway. Pursuing an MSc in Financial Engineering.
+AI\/ML Engineer with professional experience building production software, Python backend services, and AI-powered applications. Experienced in developing LLM-based systems, Retrieval-Augmented Generation (RAG) pipelines, REST APIs, and machine learning deployment workflows. Hands-on experience with Python, FastAPI, PyTorch, LangChain, AWS, Docker, and MLflow. Built an LLM reliability gateway integrating secondary-model analysis and application observability, along with an offline AI assistant using llama.cpp. Open-source contributor with a merged fix in the Snapcrafters Discord project. Currently pursuing an MSc in Financial Engineering.
 
 == Skills
 
-#strong[Languages:] Python, C++, Dart, JavaScript
+#strong[Programming Languages:] Python, C++, JavaScript, Dart, Kotlin
 
-#strong[ML & AI:] PyTorch, Transformers, OpenCV, spaCy
+#strong[Backend & Software Engineering:] FastAPI, Flask, REST APIs, backend services, modular application design, API integration
 
-#strong[LLM & RAG:] LangChain, LlamaIndex, GGUF models, prompt engineering, Chroma
+#strong[Generative AI & LLM Engineering:] LLM applications, RAG, LangChain, LlamaIndex, ChromaDB, llama.cpp, GGUF, prompt engineering
 
-#strong[MLOps:] MLflow, model versioning, experiment tracking
+#strong[AI & Machine Learning:] PyTorch, Transformers, OpenCV, spaCy, ONNX, model inference optimization
 
-#strong[Backend & DevOps:] FastAPI, Flask, Docker, AWS (Lambda, S3, ECR, DynamoDB)
+#strong[AI Reliability & Observability:] LLM response analysis, hallucination risk assessment, model calibration, Datadog
 
-#strong[Data:] Pandas, NumPy
+#strong[Cloud & Infrastructure:] AWS Lambda, Amazon S3, Amazon ECR, DynamoDB, Docker, MLflow
+
+#strong[Data Processing:] NumPy, Pandas, data processing pipelines
+
+#strong[Linux & Open Source:] Linux, Ubuntu, Snap packaging, snapcraft.yaml, desktop integration, URI schemes, Git, GitHub
 
 == Experience
 
@@ -123,25 +127,29 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
   [
     #strong[KAN Innovations], Junior AI\/ML Engineer
 
-    - Improved model calibration to enhance reliability of ML predictions in production
+    - Develop and integrate Python-based software components for production AI\/ML applications and model inference workflows.
 
-    - Optimized inference by converting PyTorch models to ONNX for faster runtime performance
+    - Design and implement end-to-end Retrieval-Augmented Generation (RAG) pipelines for domain-specific information retrieval and LLM-powered applications.
 
-    - Integrated ML models into production pipelines using AWS (Lambda, ECR, S3, DynamoDB)
+    - Integrate machine learning models into production application workflows using Python and AWS services.
 
-    - Built and evaluated Retrieval-Augmented Generation (RAG) pipelines
+    - Optimize PyTorch model inference through ONNX conversion to improve deployment efficiency.
 
-    - Used MLflow for experiment tracking, model versioning, and reproducible workflows
+    - Develop cloud-based deployment workflows using AWS Lambda, ECR, S3, and DynamoDB.
+
+    - Use MLflow for experiment tracking, model versioning, and reproducible machine learning workflows.
+
+    - Improve model calibration and prediction reliability for production machine learning applications.
 
   ],
   [
-    Mumbai, Maharashtra
+    Mumbai, India
 
     May 2025 – present
 
     
 
-    1 year 6 months
+    1 year 7 months
 
   ],
 )
@@ -150,13 +158,15 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
   [
     #strong[KAN Innovations], ML Engineer Intern
 
-    - Built a PyTorch-based ulcer detection model achieving \~85\% accuracy
+    - Developed a PyTorch-based medical image classification model for ulcer detection, achieving approximately 85\% accuracy.
 
-    - Improved performance of an eye posture detection model
+    - Improved an eye-posture detection model using computer vision and machine learning techniques.
+
+    - Contributed to model development, experimentation, and integration within applied machine learning workflows.
 
   ],
   [
-    Mumbai, Maharashtra
+    Mumbai, India
 
     Feb 2025 – May 2025
 
@@ -171,32 +181,17 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
 #regular-entry(
   [
-    #strong[Aethelgard]
+    #strong[Aethelgard - LLM Reliability Gateway]
 
-    #summary[AI governance gateway for real-time analysis of LLM outputs to detect hallucinations and risk factors.]
+    #summary[Python-based backend gateway for real-time LLM response analysis, risk assessment, and application observability.]
 
-    - Built a real-time LLM response analyzer using a secondary \"surgeon\" model for semantic risk assessment
+    - Developed a FastAPI service to process LLM responses and integrate automated response-risk analysis.
 
-    - Implemented a FastAPI gateway streaming risk metrics to Datadog
+    - Implemented a secondary-model analysis pipeline to assess semantic risks and potentially unreliable LLM responses.
 
-    - Designed automated hallucination detection logic for safer AI deployments
+    - Designed modular components for integrating response validation into LLM application workflows.
 
-  ],
-  [
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[nanoMind]
-
-    #summary[On-device AI chat app running LLMs completely offline using llama.cpp and Kotlin.]
-
-    - Enabled offline GGUF model inference on Android devices
-
-    - Implemented real-time token streaming using Kotlin Coroutines and Jetpack Compose
-
-    - Optimized LLM loading with ARM-specific performance improvements
+    - Integrated risk-metric reporting with Datadog for application observability.
 
   ],
   [
@@ -205,13 +200,49 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
 #regular-entry(
   [
-    #strong[Financial AI Agent (Demo)]
+    #strong[Financial AI Agent]
 
-    #summary[Prototype AI agent for financial data retrieval and reasoning using Python and language models.]
+    #summary[Python-based prototype for financial information retrieval and LLM-powered reasoning.]
 
-    - Built retrieval and reasoning pipelines for financial insights
+    - Developed retrieval and reasoning components for processing financial information using Python and language models.
 
-    - Implemented modular Python components for query routing and response refinement
+    - Implemented modular components for query routing and response refinement.
+
+    - Explored agent-based workflows for generating structured responses from retrieved information.
+
+  ],
+  [
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[nanoMind - Offline AI Assistant]
+
+    #summary[Android application for running quantized language models locally without an internet connection.]
+
+    - Integrated llama.cpp to execute quantized GGUF language models on Android devices.
+
+    - Implemented real-time token streaming using Kotlin Coroutines and Jetpack Compose.
+
+    - Worked on model loading and inference optimization for resource-constrained ARM-based devices.
+
+  ],
+  [
+  ],
+)
+
+== Open Source Contributions
+
+#regular-entry(
+  [
+    #strong[Discord for Linux - Snapcrafters]
+
+    - Identified and fixed a Linux desktop integration issue preventing browsers from opening Discord invite links through the discord:\/\/ URI scheme.
+
+    - Updated snapcraft.yaml to inject the x-scheme-handler\/discord MIME type into the desktop entry during the Snap build process.
+
+    - Contributed the fix to the Snapcrafters Discord repository; the change was merged.
 
   ],
   [
@@ -226,7 +257,7 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
   ],
   [
-    Remote, Washington DC
+    Remote
 
     Sept 2025 – May 2027
 
@@ -238,7 +269,7 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
 #education-entry(
   [
-    #strong[Punjab Technical University], Computer Science
+    #strong[I.K. Gujral Punjab Technical University], Computer Science and Engineering
 
   ],
   [
@@ -254,8 +285,6 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
 == Achievements
 
-Qualified the Graduate Aptitude Test in Engineering (GATE)
+Participated in Kaggle competitions focused on applied machine learning.
 
-Participated in Kaggle competitions focused on applied machine learning
-
-Active open-source contributor with AI\/ML projects on GitHub
+Developed independent software and AI\/ML projects published on GitHub.
