@@ -8,41 +8,51 @@
 
 
 # Summary
-Python-focused AI/ML Engineer at KAN Innovations with experience building and deploying production AI systems, LLM applications, and backend services. Hands-on experience with FastAPI, RAG pipelines, LLM response analysis, API integrations, and AWS infrastructure. Built Aethelgard, a FastAPI-based LLM governance gateway for real-time response risk analysis, and optimized ML inference using PyTorch and ONNX. Interested in building reliable, scalable AI infrastructure and developer tools.
+Machine Learning Engineer at KAN Innovations with hands-on experience designing, evaluating, and deploying production LLM, NLP, and computer vision pipelines. Skilled in Python, LangChain, MLflow, PyTorch, ONNX, and AWS serverless infrastructure, with proven impact reducing LLM inference costs by 40% via Redis caching, accelerating model inference by 2x, and building automated evaluation flywheels.
 
 # Skills
-**Programming:** Python, C++, JavaScript, Dart
+**Languages & Backend:** Python, C++, JavaScript, FastAPI, Flask, REST APIs, Docker, Linux
 
-**Backend & APIs:** FastAPI, Flask, REST APIs, API integration, Docker
+**LLMs, NLP & GenAI:** LangChain, LLM APIs (Gemini), RAG, Prompt Engineering, Model Evaluation & Flywheels, Redis Caching, Hugging Face Transformers, spaCy, llama.cpp
 
-**LLM & AI Infrastructure:** LLM APIs, RAG, LangChain, LlamaIndex, llama.cpp, GGUF, Chroma, prompt engineering
+**ML & Computer Vision:** PyTorch, YOLO, OpenCV, ONNX, Signal Processing, CVAT, Roboflow
 
-**ML & Deep Learning:** PyTorch, Transformers, OpenCV, spaCy, ONNX
-
-**Cloud & MLOps:** AWS Lambda, S3, ECR, DynamoDB, MLflow, model versioning, experiment tracking
-
-**Data & Computing:** NumPy, Pandas, Linux
+**Cloud & MLOps:** AWS (Lambda, ECR, EC2, S3, DynamoDB), MLflow, Experiment Tracking, Model Versioning, n8n
 
 # Experience
+## **KAN Innovations**, AI/ML Engineer
+
+Mumbai, Maharashtra
+
+June 2026 – present
+
+
+
+7 months
+
+- **Vidur (Automated Patient Remarks & Feedback Pipeline):** Architected an end-to-end LLM pipeline orchestrated via n8n on AWS EC2 using Gemini models; cut API costs by 40% through Redis semantic/response caching, engineered prompts for higher clinical accuracy, and built an automated evaluation flywheel to benchmark outputs and fine-tune proprietary models.
+
+- **ABI Device Software Integration:** Took full end-to-end ownership of integrating an ABI medical device into the core desktop executable ahead of deadline, building signal-processing algorithms and Flask-based data routing services.
+
+- **Device Performance Optimization:** Profiled and optimized software-side execution pipelines across diagnostic devices, cutting processing time by 30 seconds per run.
+
+
+
 ## **KAN Innovations**, Junior AI/ML Engineer
 
 Mumbai, Maharashtra
 
-May 2025 – present
+May 2025 – June 2026
 
 
 
-1 year 7 months
+1 year 2 months
 
-- Built and evaluated Retrieval-Augmented Generation (RAG) pipelines for AI-powered applications.
+- **Dermasole (Cloud ML & Inference Pipeline):** Built an automated post-visit data and inference pipeline on AWS (ECR, Lambda, S3, DynamoDB), tracked experiments with MLflow, and converted PyTorch models to ONNX to achieve 2x faster inference.
 
-- Integrated machine learning models into production services and deployment workflows using AWS Lambda, ECR, S3, and DynamoDB.
+- **Computer Vision & Eye Detection:** Annotated datasets using CVAT and Roboflow, trained a YOLO-based eye detection model achieving 97% accuracy, and developed an OpenCV algorithm to compute foot arch index metrics.
 
-- Optimized model inference by converting PyTorch models to ONNX, improving runtime performance.
-
-- Improved model calibration to enhance the reliability of production ML predictions.
-
-- Used MLflow for experiment tracking, model versioning, and reproducible ML workflows.
+- **RAG & Model Calibration:** Built and evaluated Retrieval-Augmented Generation (RAG) pipelines and improved model calibration for reliable production predictions.
 
 
 
@@ -56,9 +66,9 @@ Feb 2025 – May 2025
 
 3 months
 
-- Developed a PyTorch-based ulcer detection model achieving approximately 85% accuracy.
+- Developed and trained multiple disease detection models from scratch in PyTorch, achieving ~85% accuracy on ulcer detection.
 
-- Improved the performance of an eye posture detection model through model development and optimization.
+- Researched and improved eye posture detection models through iterative training and pipeline optimization.
 
 
 
@@ -67,37 +77,36 @@ Feb 2025 – May 2025
 
 FastAPI-based AI governance gateway for real-time LLM response analysis, hallucination detection, and risk assessment.
 
-- Built an LLM response analysis pipeline using a secondary model for semantic risk assessment.
+- Built an LLM response evaluation pipeline using a secondary model for semantic risk assessment, hallucination detection, and Datadog metric streaming.
 
-- Implemented a FastAPI gateway to process and analyze LLM responses.
 
-- Developed real-time risk metric streaming and Datadog integration for monitoring.
 
-- Designed automated hallucination and response-risk detection logic to improve the reliability of AI applications.
+## **Travel Assist | LangChain AI Travel Planner**
+
+Conversational AI travel assistant built with LangChain for multi-step itinerary generation and context-aware recommendations.
+
+- [GitHub](https://github.com/vinayakkamatcodes/travel_assist/tree/master) — Engineered modular LangChain chains, prompt templates, and structured output workflows in Python.
+
+
+
+## **tinyGPT | Custom Transformer Language Model**
+
+Ground-up implementation of a GPT-style autoregressive transformer language model in Python.
+
+- [GitHub](https://github.com/vinayakkamatcodes/tinygpt) — Built tokenization, self-attention blocks, and training loops from scratch to understand transformer internals.
 
 
 
 ## **nanoMind | Offline AI Assistant**
 
-On-device AI chat application running language models locally using llama.cpp and Kotlin.
+On-device AI chat application running GGUF language models locally on Android using llama.cpp and Kotlin.
 
-- Integrated GGUF language models for fully offline inference on Android devices.
-
-- Implemented real-time token streaming using Kotlin Coroutines and Jetpack Compose.
-
-- Optimized model loading and inference for ARM-based devices.
+- Implemented real-time token streaming via Kotlin Coroutines and Jetpack Compose with ARM-optimized offline inference.
 
 
 
-## **Financial AI Agent**
-
-Python-based prototype for financial data retrieval and reasoning using language models.
-
-- Built retrieval and reasoning pipelines for financial information.
-
-- Implemented modular components for query routing and response refinement.
-
-
+# Open Source
+**Snapcrafters / Discord:** [Commit d1db524](https://github.com/snapcrafters/discord/commit/d1db524c5bc0ab9d19d5f227ce19c590516f04b0) — Contributed packaging and maintenance improvements to the community-maintained Discord Snap package.
 
 # Education
 ## **WorldQuant University**, Financial Engineering
@@ -128,5 +137,3 @@ Sept 2021 – May 2025
 Qualified the Graduate Aptitude Test in Engineering (GATE).
 
 Participated in Kaggle competitions focused on applied machine learning.
-
-Active open-source contributor with AI/ML projects on GitHub.
