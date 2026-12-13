@@ -6,7 +6,7 @@
   name: "Vinayak Kamat",
   title: "Vinayak Kamat - CV",
   footer: context { [#emph[Vinayak Kamat -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Oct 2026] ],
+  top-note: [ #emph[Last updated in Dec 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,15 +80,15 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 10,
-    day: 18,
+    month: 12,
+    day: 12,
   ),
 )
 
 
 = Vinayak Kamat
 
-  #headline([Junior AI\/ML Engineer])
+  #headline([Applied AI & Agentic Systems Engineer | LangGraph, RAG & Evaluation])
 
 #connections(
   [#connection-with-icon("location-dot")[Mumbai, India]],
@@ -101,47 +101,58 @@
 
 == Summary
 
-Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. Experience with end-to-end RAG pipelines, PyTorch-to-ONNX inference optimization, and ML services on AWS (Lambda, ECR, DynamoDB). Built on-device AI with llama.cpp and a real-time hallucination detection gateway. Pursuing an MSc in Financial Engineering.
+AI\/ML Engineer with hands-on experience building agentic workflows, tool integrations, RAG pipelines, and automated evaluation harnesses in Python. Skilled in LangGraph, LangChain, Model Context Protocol (MCP) tooling, vector retrieval, pytest, and CI\/CD-backed model\/agent evaluation, with a strong background in production ML systems and quantitative analysis.
 
 == Skills
 
-#strong[Languages:] Python, C++, Dart, JavaScript
+#strong[Languages & Testing:] Python (type annotations, pytest), C++, JavaScript, SQL
 
-#strong[ML & AI:] PyTorch, Transformers, OpenCV, spaCy
+#strong[Agents, LLMs & RAG:] LangGraph, LangChain, MCP (Model Context Protocol), RAG, Chroma, Embeddings, Prompt Engineering, LLM Evaluation & Regression Harnesses
 
-#strong[LLM & RAG:] LangChain, LlamaIndex, GGUF models, prompt engineering, Chroma
-
-#strong[MLOps:] MLflow, model versioning, experiment tracking
-
-#strong[Backend & DevOps:] FastAPI, Flask, Docker, AWS (Lambda, S3, ECR, DynamoDB)
-
-#strong[Data:] Pandas, NumPy
+#strong[ML, CV & Infra:] PyTorch, ONNX, OpenCV, YOLO, FastAPI, Flask, Docker, Redis, AWS (Lambda, ECR, EC2, S3, DynamoDB), MLflow, Git & CI\/CD
 
 == Experience
 
 #regular-entry(
   [
-    #strong[KAN Innovations], Junior AI\/ML Engineer
+    #strong[KAN Innovations], AI\/ML Engineer
 
-    - Improved model calibration to enhance reliability of ML predictions in production
+    - Automated LLM Workflow & Evaluation Pipeline (Vidur): Built an end-to-end LLM pipeline orchestrated via n8n on AWS EC2 with Gemini models, response\/semantic caching via Redis (cutting LLM API costs by 40\%), and an automated evaluation flywheel to benchmark outputs and catch regressions.
 
-    - Optimized inference by converting PyTorch models to ONNX for faster runtime performance
-
-    - Integrated ML models into production pipelines using AWS (Lambda, ECR, S3, DynamoDB)
-
-    - Built and evaluated Retrieval-Augmented Generation (RAG) pipelines
-
-    - Used MLflow for experiment tracking, model versioning, and reproducible workflows
+    - Data & Signal Processing Pipelines: Built and integrated signal-processing algorithms and Flask-based data routing services with validation and failure handling, reducing pipeline execution time by 30 seconds per run.
 
   ],
   [
     Mumbai, Maharashtra
 
-    May 2025 – present
+    June 2026 – present
 
     
 
-    1 year 6 months
+    7 months
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[KAN Innovations], Junior AI\/ML Engineer
+
+    - RAG & Model Reliability: Built and evaluated Retrieval-Augmented Generation (RAG) pipelines and improved model calibration for dependable production outputs.
+
+    - Production ML & Inference Optimization (Dermasole): Built automated data and inference pipelines on AWS (ECR, Lambda, S3, DynamoDB) with MLflow tracking and PyTorch-to-ONNX conversion for 2x faster inference.
+
+    - Computer Vision & Dataset Pipelines: Created vision pipelines using CVAT, Roboflow, PyTorch\/YOLO (97\% accuracy), and OpenCV.
+
+  ],
+  [
+    Mumbai, Maharashtra
+
+    May 2025 – June 2026
+
+    
+
+    1 year 2 months
 
   ],
 )
@@ -150,9 +161,7 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
   [
     #strong[KAN Innovations], ML Engineer Intern
 
-    - Built a PyTorch-based ulcer detection model achieving \~85\% accuracy
-
-    - Improved performance of an eye posture detection model
+    - Trained and evaluated supervised deep learning models in PyTorch (achieving \~85\% accuracy on ulcer detection) and improved eye posture detection through iterative experimentation and error analysis.
 
   ],
   [
@@ -171,15 +180,11 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
 #regular-entry(
   [
-    #strong[Aethelgard]
+    #strong[KathaForge | Multi-Agent Orchestration & Evaluation Pipeline]
 
-    #summary[AI governance gateway for real-time analysis of LLM outputs to detect hallucinations and risk factors.]
+    #summary[Multi-agent workflow and automated evaluation pipeline built with LangGraph, FastAPI, and Docker.]
 
-    - Built a real-time LLM response analyzer using a secondary \"surgeon\" model for semantic risk assessment
-
-    - Implemented a FastAPI gateway streaming risk metrics to Datadog
-
-    - Designed automated hallucination detection logic for safer AI deployments
+    - Implemented stateful agent nodes, edges, and deduplication\/validation steps with an automated LLM-as-a-Judge evaluation harness to catch output regressions.
 
   ],
   [
@@ -188,15 +193,11 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
 #regular-entry(
   [
-    #strong[nanoMind]
+    #strong[Sec-Data-Classifier | Document Classification & Testing Suite]
 
-    #summary[On-device AI chat app running LLMs completely offline using llama.cpp and Kotlin.]
+    #summary[Sensitive data and document classification service built with MLflow, FastAPI, and pytest.]
 
-    - Enabled offline GGUF model inference on Android devices
-
-    - Implemented real-time token streaming using Kotlin Coroutines and Jetpack Compose
-
-    - Optimized LLM loading with ARM-specific performance improvements
+    - Developed modular Python classification components, experiment tracking via MLflow, and unit\/integration test suites in pytest.
 
   ],
   [
@@ -205,13 +206,37 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
 #regular-entry(
   [
-    #strong[Financial AI Agent (Demo)]
+    #strong[Aethelgard | LLM Governance & Hallucination Evaluation Gateway]
 
-    #summary[Prototype AI agent for financial data retrieval and reasoning using Python and language models.]
+    #summary[FastAPI-based gateway for real-time LLM response analysis, hallucination detection, and risk scoring.]
 
-    - Built retrieval and reasoning pipelines for financial insights
+    - Built automated evaluation checks and telemetry streaming to Datadog to monitor model behavior and reliability risks.
 
-    - Implemented modular Python components for query routing and response refinement
+  ],
+  [
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Travel Assist | LangChain Workflow Assistant]
+
+    #summary[Conversational workflow assistant built with LangChain for multi-step planning and structured outputs.]
+
+    - Implemented modular LangChain workflows, prompt templates, and structured output parsing in Python.
+
+  ],
+  [
+  ],
+)
+
+== Open Source
+
+#regular-entry(
+  [
+    #strong[Snapcrafters \/ Discord (Commit d1db524)]
+
+    - Contributed packaging and maintenance updates to the community-maintained Discord Snap package.
 
   ],
   [
@@ -222,17 +247,17 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
 #education-entry(
   [
-    #strong[WorldQuant University], Financial Engineering
+    #strong[WorldQuant University], Financial Engineering (Quantitative Modeling, Stochastic Calculus, Time Series & Financial Econometrics)
 
   ],
   [
     Remote, Washington DC
 
-    Sept 2025 – May 2027
+    Sept 2025 – July 2026
 
   ],
   degree-column: [
-    #strong[MSc]
+    #strong[MSc (Coursework Completed)]
   ],
 )
 
@@ -254,8 +279,6 @@ Junior AI\/ML Engineer at KAN Innovations building production-ready AI systems. 
 
 == Achievements
 
-Qualified the Graduate Aptitude Test in Engineering (GATE)
+Qualified the Graduate Aptitude Test in Engineering (GATE) in Computer Science.
 
-Participated in Kaggle competitions focused on applied machine learning
-
-Active open-source contributor with AI\/ML projects on GitHub
+Participated in applied machine learning competitions on Kaggle and quantitative trading challenges.

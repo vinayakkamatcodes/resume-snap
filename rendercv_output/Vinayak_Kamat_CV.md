@@ -8,41 +8,47 @@
 
 
 # Summary
-Junior AI/ML Engineer at KAN Innovations building production-ready AI systems. Experience with end-to-end RAG pipelines, PyTorch-to-ONNX inference optimization, and ML services on AWS (Lambda, ECR, DynamoDB). Built on-device AI with llama.cpp and a real-time hallucination detection gateway. Pursuing an MSc in Financial Engineering.
+AI/ML Engineer with hands-on experience building agentic workflows, tool integrations, RAG pipelines, and automated evaluation harnesses in Python. Skilled in LangGraph, LangChain, Model Context Protocol (MCP) tooling, vector retrieval, pytest, and CI/CD-backed model/agent evaluation, with a strong background in production ML systems and quantitative analysis.
 
 # Skills
-**Languages:** Python, C++, Dart, JavaScript
+**Languages & Testing:** Python (type annotations, pytest), C++, JavaScript, SQL
 
-**ML & AI:** PyTorch, Transformers, OpenCV, spaCy
+**Agents, LLMs & RAG:** LangGraph, LangChain, MCP (Model Context Protocol), RAG, Chroma, Embeddings, Prompt Engineering, LLM Evaluation & Regression Harnesses
 
-**LLM & RAG:** LangChain, LlamaIndex, GGUF models, prompt engineering, Chroma
-
-**MLOps:** MLflow, model versioning, experiment tracking
-
-**Backend & DevOps:** FastAPI, Flask, Docker, AWS (Lambda, S3, ECR, DynamoDB)
-
-**Data:** Pandas, NumPy
+**ML, CV & Infra:** PyTorch, ONNX, OpenCV, YOLO, FastAPI, Flask, Docker, Redis, AWS (Lambda, ECR, EC2, S3, DynamoDB), MLflow, Git & CI/CD
 
 # Experience
+## **KAN Innovations**, AI/ML Engineer
+
+Mumbai, Maharashtra
+
+June 2026 – present
+
+
+
+7 months
+
+- Automated LLM Workflow & Evaluation Pipeline (Vidur): Built an end-to-end LLM pipeline orchestrated via n8n on AWS EC2 with Gemini models, response/semantic caching via Redis (cutting LLM API costs by 40%), and an automated evaluation flywheel to benchmark outputs and catch regressions.
+
+- Data & Signal Processing Pipelines: Built and integrated signal-processing algorithms and Flask-based data routing services with validation and failure handling, reducing pipeline execution time by 30 seconds per run.
+
+
+
 ## **KAN Innovations**, Junior AI/ML Engineer
 
 Mumbai, Maharashtra
 
-May 2025 – present
+May 2025 – June 2026
 
 
 
-1 year 6 months
+1 year 2 months
 
-- Improved model calibration to enhance reliability of ML predictions in production
+- RAG & Model Reliability: Built and evaluated Retrieval-Augmented Generation (RAG) pipelines and improved model calibration for dependable production outputs.
 
-- Optimized inference by converting PyTorch models to ONNX for faster runtime performance
+- Production ML & Inference Optimization (Dermasole): Built automated data and inference pipelines on AWS (ECR, Lambda, S3, DynamoDB) with MLflow tracking and PyTorch-to-ONNX conversion for 2x faster inference.
 
-- Integrated ML models into production pipelines using AWS (Lambda, ECR, S3, DynamoDB)
-
-- Built and evaluated Retrieval-Augmented Generation (RAG) pipelines
-
-- Used MLflow for experiment tracking, model versioning, and reproducible workflows
+- Computer Vision & Dataset Pipelines: Created vision pipelines using CVAT, Roboflow, PyTorch/YOLO (97% accuracy), and OpenCV.
 
 
 
@@ -56,57 +62,60 @@ Feb 2025 – May 2025
 
 3 months
 
-- Built a PyTorch-based ulcer detection model achieving ~85% accuracy
-
-- Improved performance of an eye posture detection model
+- Trained and evaluated supervised deep learning models in PyTorch (achieving ~85% accuracy on ulcer detection) and improved eye posture detection through iterative experimentation and error analysis.
 
 
 
 # Projects
-## **Aethelgard**
+## **KathaForge | Multi-Agent Orchestration & Evaluation Pipeline**
 
-AI governance gateway for real-time analysis of LLM outputs to detect hallucinations and risk factors.
+Multi-agent workflow and automated evaluation pipeline built with LangGraph, FastAPI, and Docker.
 
-- Built a real-time LLM response analyzer using a secondary "surgeon" model for semantic risk assessment
-
-- Implemented a FastAPI gateway streaming risk metrics to Datadog
-
-- Designed automated hallucination detection logic for safer AI deployments
+- Implemented stateful agent nodes, edges, and deduplication/validation steps with an automated LLM-as-a-Judge evaluation harness to catch output regressions.
 
 
 
-## **nanoMind**
+## **Sec-Data-Classifier | Document Classification & Testing Suite**
 
-On-device AI chat app running LLMs completely offline using llama.cpp and Kotlin.
+Sensitive data and document classification service built with MLflow, FastAPI, and pytest.
 
-- Enabled offline GGUF model inference on Android devices
-
-- Implemented real-time token streaming using Kotlin Coroutines and Jetpack Compose
-
-- Optimized LLM loading with ARM-specific performance improvements
+- Developed modular Python classification components, experiment tracking via MLflow, and unit/integration test suites in pytest.
 
 
 
-## **Financial AI Agent (Demo)**
+## **Aethelgard | LLM Governance & Hallucination Evaluation Gateway**
 
-Prototype AI agent for financial data retrieval and reasoning using Python and language models.
+FastAPI-based gateway for real-time LLM response analysis, hallucination detection, and risk scoring.
 
-- Built retrieval and reasoning pipelines for financial insights
+- Built automated evaluation checks and telemetry streaming to Datadog to monitor model behavior and reliability risks.
 
-- Implemented modular Python components for query routing and response refinement
+
+
+## **Travel Assist | LangChain Workflow Assistant**
+
+Conversational workflow assistant built with LangChain for multi-step planning and structured outputs.
+
+- Implemented modular LangChain workflows, prompt templates, and structured output parsing in Python.
+
+
+
+# Open Source
+## **Snapcrafters / Discord (Commit d1db524)**
+
+- Contributed packaging and maintenance updates to the community-maintained Discord Snap package.
 
 
 
 # Education
-## **WorldQuant University**, Financial Engineering
+## **WorldQuant University**, Financial Engineering (Quantitative Modeling, Stochastic Calculus, Time Series & Financial Econometrics)
 
-**MSc**
+**MSc (Coursework Completed)**
 
 
 Remote, Washington DC
 
 
-Sept 2025 – May 2027
+Sept 2025 – July 2026
 
 
 
@@ -123,8 +132,6 @@ Sept 2021 – May 2025
 
 
 # Achievements
-Qualified the Graduate Aptitude Test in Engineering (GATE)
+Qualified the Graduate Aptitude Test in Engineering (GATE) in Computer Science.
 
-Participated in Kaggle competitions focused on applied machine learning
-
-Active open-source contributor with AI/ML projects on GitHub
+Participated in applied machine learning competitions on Kaggle and quantitative trading challenges.
